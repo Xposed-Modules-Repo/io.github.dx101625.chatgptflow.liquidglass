@@ -7,9 +7,13 @@
 
 ## 📸 实机预览
 
-| 主聊天页 · 悬浮水滴底栏 | 扩展探索页 · 液态玻璃瓷砖 | 设置页 · 全分组玻璃卡片 | 模块控制台 · 外观参数 |
-| :---: | :---: | :---: | :---: |
-| ![主聊天页](https://raw.githubusercontent.com/dx101625/ChatGPT-Flow-LiquidGlass/liquid-glass/docs/images/showcase-home.png) | ![扩展探索页](https://raw.githubusercontent.com/dx101625/ChatGPT-Flow-LiquidGlass/liquid-glass/docs/images/showcase-explore.png) | ![设置页](https://raw.githubusercontent.com/dx101625/ChatGPT-Flow-LiquidGlass/liquid-glass/docs/images/showcase-settings.png) | ![外观设置](https://raw.githubusercontent.com/dx101625/ChatGPT-Flow-LiquidGlass/liquid-glass/docs/images/showcase-module-dark.png) |
+| 主聊天页 | 扩展探索页 | 设置页 |
+| :---: | :---: | :---: |
+| ![主聊天页](https://raw.githubusercontent.com/dx101625/ChatGPT-Flow-LiquidGlass/liquid-glass/docs/images/showcase-home.png) | ![扩展探索页](https://raw.githubusercontent.com/dx101625/ChatGPT-Flow-LiquidGlass/liquid-glass/docs/images/showcase-explore.png) | ![设置页](https://raw.githubusercontent.com/dx101625/ChatGPT-Flow-LiquidGlass/liquid-glass/docs/images/showcase-settings.png) |
+
+| 模块概览 | 背景与配色 | 玻璃与动效 |
+| :---: | :---: | :---: |
+| ![模块概览](https://raw.githubusercontent.com/dx101625/ChatGPT-Flow-LiquidGlass/liquid-glass/docs/images/showcase-module-overview.png) | ![背景与配色](https://raw.githubusercontent.com/dx101625/ChatGPT-Flow-LiquidGlass/liquid-glass/docs/images/showcase-module-background.png) | ![玻璃与动效](https://raw.githubusercontent.com/dx101625/ChatGPT-Flow-LiquidGlass/liquid-glass/docs/images/showcase-module-glass.png) |
 
 ## ✨ 核心特性
 
